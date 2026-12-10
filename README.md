@@ -1,0 +1,10 @@
+# Model UMEGA Plus
+
+Model adopsi layanan pemerintahan digital di Indonesia. Arsip ini berisi dua diagram asli dan enam tabel agregat dari delapan unggahan sumber tanggal 10 Desember 2026.
+
+- `diagram/` memuat diagram model pengukuran dan hasil jalur.
+- `smartpls/` memuat empat ekstrak laporan SmartPLS. Masing-masing dibuat dari satu ekspor sumber. Nama konstruk, statistik, dan angka berasal dari ekspor tersebut. Skor individu, residual per kasus, matriks indikator per responden, nama berkas sumber data, dan log eksekusi dikeluarkan.
+- `data/distribusi_butir_survei_agregat.csv` memuat distribusi skor 1–5 untuk 90 butir dari 492 baris yang mencatat persetujuan berpartisipasi. Berkas sumber memiliki 493 baris tanggapan, termasuk satu baris yang menyatakan tidak bersedia. Baris tersebut dikeluarkan dari distribusi ini.
+- `data/ringkasan_wawancara_agregat.csv` memuat frekuensi jawaban 26 informan pada dua pertanyaan tertutup. Jawaban bebas dan identitas informan disimpan bersama data sumber yang dikelola secara terpisah.
+
+Diagram dan keluaran SmartPLS mencerminkan model saat diekspor. Ringkasan survei dihitung secara terpisah dengan menyaring jawaban persetujuan. Cocokkan jumlah kasus dalam ekspor SmartPLS dengan sampel yang memenuhi syarat sebelum menggunakan keduanya sebagai hasil dari sampel yang sama. CSV menggunakan UTF-8.
